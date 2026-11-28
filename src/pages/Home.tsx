@@ -21,7 +21,7 @@ export default function Home() {
         </svg>
       ),
       title: 'Mobile Development',
-      description: '8+ years building iOS & Android apps with Flutter, Swift, and Kotlin',
+      description: '10 years in software · Flutter and Dart, with native iOS and Android integrations',
     },
     {
       icon: (

@@ -4,13 +4,13 @@ export const projects: Project[] = [
   {
     id: 'seven',
     title: 'SEVEN | سڤن',
-    description: "Entertainment super-app for Qiddiya's SEVEN destinations, built at Globant",
+    description: 'Modular Flutter app for Saudi Entertainment Ventures, contributed at Globant',
     longDescription:
-      "Working at Globant on SEVEN, the official app for Qiddiya's SEVEN entertainment destinations across Saudi Arabia. The app lets users discover nearby SEVEN venues, browse attractions and events, book tickets with seamless in-app payments, and access personalized offers and experiences tailored to their interests. Built with a focus on performance, localization (English/Arabic), and a smooth booking flow across iOS and Android.",
+      'Contributed at Globant to SEVEN, a large modular Flutter app for Saudi Entertainment Ventures, built by more than 20 Globant engineers in a Melos workspace. Built the transaction history feature with Clean Architecture, Cubit and tests, implemented a recognized-user registration flow and a feature-flagged consent step, and improved shared UI components across iOS and Android.',
     tech: [
       'Flutter',
       'Clean Architecture',
-      'Booking & Payments',
+      'Melos',
       'Multi-language (i18n)',
       'iOS',
       'Android',
@@ -59,7 +59,7 @@ export const projects: Project[] = [
     title: 'Erwaa | إرواء',
     description: 'Enterprise app with clean architecture, BLoC, and comprehensive testing',
     longDescription:
-      'Led the Erwaa project for 2 years at Squadio, enhancing its market fit and performance. Developed from initial development phase to production. Implemented multiple features including FCM, Crashlytics, Dynamic Link, and Remote Config. Enhanced clean architecture using BLoC state management. Added unit testing and integration tests, refactored code to SDLC principles, and implemented multiple flavors.',
+      'Senior mobile engineer on Erwaa, a Flutter charity and donation platform, from its early MVP stage. Delivered features, reviewed and merged pull requests across the team, and supported App Store and Google Play releases.',
     tech: [
       'Flutter',
       'BLoC',
@@ -85,7 +85,7 @@ export const projects: Project[] = [
     title: 'Maraya - مرايا',
     description: 'Arab fashion marketplace - preparing the app for market launch on iOS & Android',
     longDescription:
-      'Led the Maraya project at Cander, resolving technical challenges and preparing the app for market launch on iOS and Android platforms. Redesigned and implemented a new UI version to enhance user experience. The app is a comprehensive fashion marketplace targeting the Arab market.',
+      'Took over Maraya, a luxury e-commerce app for the Saudi market, shortly before launch; shipped the production release and continued as the sole mobile engineer. Added Sentry monitoring, Shorebird updates, Customer.io and FCM messaging, Adjust attribution and Tabby buy-now-pay-later checkout, and refactored core shopping flows.',
     tech: [
       'Flutter',
       'Clean Architecture',
