@@ -1,6 +1,6 @@
 import type { Experience } from '../types'
 
-// Mirrors the live LinkedIn Experience entries (29 Nov 2026).
+// Mirrors the live LinkedIn Experience entries (29 Nov 2026, after the Ahmed review fixes).
 export const experiences: Experience[] = [
   {
     id: 'talento',
@@ -10,16 +10,18 @@ export const experiences: Experience[] = [
     startDate: '2026-03',
     endDate: 'Present',
     summary:
-      "I took over Fidat's Flutter app in March 2026 and became its sole mobile engineer after the handover, responsible for mobile architecture and delivery for the patient-facing healthcare financing app.",
+      "I took over Fidat's Flutter app in March 2026 and became its sole mobile engineer after the handover. Fidat is a patient-facing healthcare-financing app for the Saudi market: identity verification, financing applications, digital contract signing and payments.",
     description: [
-      'Helped set up a shared handoff workflow with the backend and full-stack engineers: feature discussions in Jira, implementation handoffs in Markdown and project documentation in Confluence, used across our feature work.',
-      'Refactored sign-in and navigation to make new journeys easier to add.',
-      'Integrated a native card payment SDK on iOS and Android and Apple Pay on iOS, and improved installment and settlement flows.',
-      "Added an app lock on top of sign-in, and selected and integrated a runtime app-protection SDK to address the client's security and compliance requirements.",
-      'Maintained and extended automated iOS and Android build and release workflows with Fastlane and GitHub Actions.',
+      'Own the mobile architecture of the existing Flutter app, and extended its feature-based Clean Architecture as I built new steps in the financing journey, starting by reorganizing sign-in and navigation so new journeys were easier to add.',
+      "Own the mobile integration layer across many API integrations, and designed how the app holds each one's states and failure cases.",
+      'Delivered native card payments on iOS and Android and Apple Pay on iOS, and improved the installment and settlement flows.',
+      "Added an app lock on top of sign-in, and selected and integrated runtime app protection for the client's security and compliance requirements.",
+      'Work directly with the UI/UX designer on usability decisions, reviewing flows for how they behave on mobile, not just how they look.',
+      'Set up automated iOS releases and GitHub Actions release and pull-request checks, and extended the existing Android release workflow.',
+      'Helped set up a shared way of handing off work with the backend and full-stack engineers: features in Jira, implementation handoffs in Markdown both ways, and docs in Confluence, documenting the API behavior and failure cases everyone builds from.',
     ],
     results: [
-      'After the handover, I continued mobile delivery as the sole mobile engineer and added native card payments, Apple Pay on iOS and runtime app protection to the inherited app.',
+      'After the handover, I continued delivery as the sole mobile engineer and added native card payments, Apple Pay on iOS and runtime app protection to the existing app.',
     ],
     tech: ['Flutter', 'Dart', 'Swift', 'Kotlin', 'Clean Architecture', 'BLoC / Cubit', 'Payment Integrations', 'Apple Pay', 'GitHub Actions', 'Fastlane'],
   },
@@ -31,7 +33,7 @@ export const experiences: Experience[] = [
     startDate: '2025-12',
     endDate: '2026-03',
     summary:
-      'I contributed to SEVEN, a modular Flutter app for Saudi Entertainment Ventures, as part of a large Globant engineering team. I worked across feature modules and shared UI packages in a Melos workspace.',
+      'On a fixed-term contract, I contributed to SEVEN, a modular Flutter app for Saudi Entertainment Ventures, as part of a large Globant engineering team. I worked across feature modules and shared UI packages in a Melos workspace.',
     description: [
       'Built the transaction history feature in the account area using Clean Architecture and Cubit.',
       'Traced a recurring content-loading issue to a fetch that UI rebuilds kept triggering, and moved it into the widget lifecycle so it runs once after the screen is built and again when the language changes.',
@@ -51,9 +53,9 @@ export const experiences: Experience[] = [
     period: 'Jul 2023 – Nov 2025',
     startDate: '2023-07',
     endDate: '2025-11',
-    summary: 'At Cander, my Flutter work included URNT and Maraya.',
+    summary: 'At Cander, my Flutter work included URNT and Maraya. Remote contract; until July 2024 it ran in parallel with my Squadio contract.',
     description: [
-      'Built URNT, a property rental and booking app, from scratch using Flutter and Dart and prepared the iOS and Android releases.',
+      'Built URNT, a property rental and booking app, from scratch using Flutter and Dart and prepared the iOS and Android release builds.',
       'Acted as mobile lead on Maraya, a luxury e-commerce app, taking over its Flutter codebase shortly before launch and coordinating with backend, QA and design.',
       'Before launch, set up Sentry for crash monitoring, Shorebird for app updates, and Customer.io with Firebase Cloud Messaging (FCM) for messaging, and worked on Tabby buy-now-pay-later across the product and checkout screens.',
       'After launch, added Adjust for attribution and reorganized product details, the cart, the wishlist and categories.',
@@ -70,7 +72,7 @@ export const experiences: Experience[] = [
     period: 'Jul 2024 – Aug 2024',
     startDate: '2024-07',
     endDate: '2024-08',
-    summary: 'Instructor in an intensive ITI training program.',
+    summary: 'Instructor in an intensive ITI training program. A two-month teaching contract, alongside my engineering work.',
     description: [
       'Taught Flutter, Dart and object-oriented programming.',
       'Designed and delivered practical workshops covering widgets, state management, mobile architecture and debugging.',
@@ -86,13 +88,16 @@ export const experiences: Experience[] = [
     startDate: '2022-01',
     endDate: '2024-07',
     summary:
-      'At Squadio, I joined Erwaa, a Flutter charity and donation platform, as a senior mobile engineer during its early MVP stage.',
+      'At Squadio, I joined Erwaa, a Flutter charity and donation platform, as a senior mobile engineer during its early MVP stage. Remote contract; from July 2023 it ran in parallel with my contract at Cander.',
     description: [
       'Delivered features on Erwaa and reviewed and merged pull requests across the team.',
       'Implemented event and attendee flows in Smart Pass, including code scanning and API integrations.',
       'Contributed to sprint planning and release coordination.',
     ],
-    results: ['Received a certificate of appreciation in July 2022 for my work on the Erwaa app.'],
+    results: [
+      'Received a certificate of appreciation in July 2022 for my work on the Erwaa app.',
+      'Erwaa has 100K+ downloads on Google Play and a 4.7★ rating from 63K+ ratings on the App Store.',
+    ],
     tech: ['Flutter', 'BLoC / Cubit', 'Stacked', 'Firebase', 'REST APIs'],
   },
   {
@@ -107,6 +112,9 @@ export const experiences: Experience[] = [
       'Developed commerce features for Jawhara, including product search, cart and checkout, and prepared iOS release builds.',
       'Worked on online payments, cart rules and delivery address selection in Radwa Express, and prepared builds for TestFlight and Android internal testing.',
       'Integrated QR-code scanning, WordPress APIs and REST APIs for commerce flows.',
+    ],
+    results: [
+      'Radwa Express has 50K+ downloads on Google Play and a 4.5★ rating from 5.8K+ ratings on the App Store, and Jawhara has 10K+ downloads on Google Play.',
     ],
     tech: ['Flutter', 'REST APIs', 'WordPress APIs', 'Firebase'],
   },

@@ -8,7 +8,7 @@ export const projects: Project[] = [
     title: 'Fidat',
     description: 'A patient-facing Flutter app for healthcare financing in Saudi Arabia.',
     longDescription:
-      "A patient-facing Flutter app for healthcare financing in Saudi Arabia.\n\nChallenge\nTake over an existing app and prepare it for the client's security and compliance review.\n\nWhat I did\n• Refactored sign-in and navigation.\n• Integrated native card payments and Apple Pay.\n• Added an app lock and runtime app protection.\n• Helped set up shared handoffs with the backend team.\n\nResult\nKept delivery going as the only mobile engineer after the handover, with payments and app protection added to the inherited app.",
+      "A patient-facing Flutter app for healthcare financing in Saudi Arabia: identity verification, financing applications, digital contract signing and payments.\n\nChallenge\nTake over an existing Flutter app, keep mobile delivery moving, add payments and prepare it for the client's security review.\n\nWhat I did\n• Reorganized sign-in and navigation first, then extended the app's feature-based Clean Architecture as I built new steps in the financing journey.\n• Integrated native card payments on iOS and Android and Apple Pay on iOS, and improved the installment and settlement flows.\n• Added an app lock and runtime app protection for the client's security and compliance requirements.\n• Helped set up shared handoffs with the backend and full-stack engineers, documenting API behavior and failure cases.\n\nResult\nAfter the handover, continued delivery as the sole mobile engineer, with card payments, Apple Pay and app protection added to the existing app.",
     tech: ['Flutter', 'Dart', 'Swift', 'Kotlin', 'Payments', 'Apple Pay', 'Mobile Security'],
     image: '/mobile-engineer/projects/fidat-cover.png',
     links: {
@@ -48,9 +48,9 @@ export const projects: Project[] = [
   {
     id: 'urnt',
     title: 'URNT | يورينت',
-    description: 'A Flutter property rental and booking app.',
+    description: "A Flutter property rental and booking app, with the guest and host sides in one app.",
     longDescription:
-      'A Flutter property rental and booking app.\n\nWhat I did\n• Built the app from scratch.\n• Prepared the iOS and Android releases.',
+      "A Flutter property rental and booking app, with the guest and host sides in one app.\n\nWhat I did\n• Built the app from scratch.\n• Built search for hourly, daily and monthly stays, with map-based locations and filters.\n• Built booking, calendar availability and day-by-day pricing.\n• Built host tools for listing a property with photos and videos, discounts and packages.\n• Integrated online payments, including Apple Pay and a buy-now-pay-later option, plus reviews, chat and push notifications.\n• Set up Sentry crash reporting and prepared the iOS and Android release builds.",
     tech: ['Flutter', 'Dart', 'iOS', 'Android'],
     image: '/mobile-engineer/projects/urnt-cover.png',
     links: {
@@ -64,7 +64,7 @@ export const projects: Project[] = [
     title: 'Flutter Checker',
     description: 'A VS Code extension that flags outdated Flutter and Dart packages.',
     longDescription:
-      'A VS Code extension that flags outdated Flutter and Dart packages.\n\nWhat I did\n• Built and published the extension.\n• Showed version differences inline in pubspec.yaml.\n• Added individual and bulk updates.',
+      "A VS Code extension that flags outdated Flutter and Dart packages.\n\nWhat I did\n• Built and published the extension.\n• Showed version differences inline in pubspec.yaml.\n• Added individual and bulk updates.\n\nResult\n1K+ installs on the VS Code Marketplace.",
     tech: ['Dart', 'VS Code', 'pub.dev'],
     image: '/mobile-engineer/projects/flutter-checker-cover.png',
     links: {},
@@ -73,9 +73,9 @@ export const projects: Project[] = [
   {
     id: 'erwaa',
     title: 'Erwaa | إرواء',
-    description: 'A Flutter charity and donation platform.',
+    description: "A Flutter charity app in Saudi Arabia for ordering water for mosques and homes.",
     longDescription:
-      'A Flutter charity and donation platform, which I joined as a senior mobile engineer during its early MVP stage.\n\nWhat I did\n• Delivered features.\n• Reviewed and merged pull requests across the team.\n• Supported App Store and Google Play releases.',
+      "A Flutter charity app in Saudi Arabia for ordering water for mosques and homes, which I joined as a senior mobile engineer during its early MVP stage.\n\nWhat I did\n• Built the mosque ordering flow: choosing a mosque on the map, its products and the order summary.\n• Added scheduled and recurring orders, gift orders, and offers and brands on the products page.\n• Reviewed and merged pull requests across the team, and contributed to the driver app.\n• Later, on a part-time contract, integrated Apple Pay and card checkout, added the wallet, and automated iOS and Android releases with Fastlane and Bitbucket Pipelines (TestFlight, Firebase App Distribution and Google Play).\n• Supported App Store and Google Play releases.\n\nResult\nErwaa has 100K+ downloads on Google Play and a 4.7★ rating from 63K+ ratings on the App Store.",
     tech: ['Flutter', 'BLoC', 'Firebase', 'REST APIs'],
     image: '/mobile-engineer/projects/erwaa-cover.png',
     links: {
@@ -115,7 +115,7 @@ export const projects: Project[] = [
     title: 'Radwa Express | رضوى إكسبريس',
     description: 'A Saudi grocery app.',
     longDescription:
-      'A Saudi grocery app.\n\nWhat I did\n• Worked on online payments, cart rules and delivery-address selection.\n• Prepared TestFlight and Android internal-testing builds.',
+      "A Saudi grocery app.\n\nWhat I did\n• Worked on online payments, cart rules and delivery-address selection.\n• Prepared TestFlight and Android internal-testing builds.\n\nResult\nRadwa Express has 50K+ downloads on Google Play and a 4.5★ rating from 5.8K+ ratings on the App Store.",
     tech: ['Flutter', 'WordPress API', 'Payments'],
     image: '/mobile-engineer/projects/radwa-express-cover.png',
     links: {
