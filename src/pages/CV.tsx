@@ -94,6 +94,7 @@ export default function CV() {
                 </svg>
                 {resume.personal.email}
               </div>
+              {resume.personal.phone && (
               <div className="flex items-center">
                 <svg
                   className="w-5 h-5 mr-2"
@@ -110,6 +111,7 @@ export default function CV() {
                 </svg>
                 {resume.personal.phone}
               </div>
+              )}
             </div>
             <div className="flex flex-wrap gap-4 mt-2 text-gray-600 dark:text-gray-400 print:text-gray-700">
               <a
@@ -162,9 +164,17 @@ export default function CV() {
                       {exp.period}
                     </p>
                   </div>
+                  {exp.summary && (
+                    <p className="text-gray-700 dark:text-gray-300 print:text-gray-800 mb-2">
+                      {exp.summary}
+                    </p>
+                  )}
                   <ul className="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300 print:text-gray-800">
                     {exp.description.map((item, index) => (
                       <li key={index}>{item}</li>
+                    ))}
+                    {exp.results?.map((item, index) => (
+                      <li key={`r${index}`}>{item}</li>
                     ))}
                   </ul>
                 </div>

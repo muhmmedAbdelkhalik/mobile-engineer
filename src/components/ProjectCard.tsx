@@ -78,8 +78,20 @@ export default function ProjectCard({ project, onClick }: ProjectCardProps) {
           </svg>
         </div>
 
-        {(project.links.appStore || project.links.playStore) && (
+        {(project.links.appStore || project.links.playStore || project.links.caseStudy) && (
           <div className="flex items-center gap-2">
+            {project.links.caseStudy && (
+              <a
+                href={project.links.caseStudy}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={e => e.stopPropagation()}
+                aria-label={`${project.title} case study (PDF)`}
+                className="text-xs px-2 py-1 rounded bg-primary-600 text-white hover:bg-primary-700 transition-colors"
+              >
+                Case study
+              </a>
+            )}
             {project.links.appStore && (
               <a
                 href={project.links.appStore}

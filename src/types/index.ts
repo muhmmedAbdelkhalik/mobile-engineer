@@ -3,7 +3,7 @@ export interface SiteMeta {
   title: string
   location: string
   email: string
-  phone: string
+  phone?: string
   github: string
   linkedin: string
   bio: string
@@ -22,6 +22,7 @@ export interface Project {
     live?: string
     appStore?: string
     playStore?: string
+    caseStudy?: string
   }
   featured: boolean
 }
@@ -33,7 +34,12 @@ export interface Experience {
   period: string
   startDate: string
   endDate: string
+  /** One-line role summary shown above "What I did". */
+  summary?: string
+  /** "What I did" bullets. */
   description: string[]
+  /** "Results" bullets, only where a source supports them. */
+  results?: string[]
   tech?: string[]
 }
 

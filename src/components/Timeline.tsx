@@ -45,6 +45,16 @@ export default function Timeline({ experiences }: TimelineProps) {
                 <p className="text-lg text-gray-700 dark:text-gray-300 mb-3">
                   {exp.company}
                 </p>
+                {exp.summary && (
+                  <p className="text-gray-700 dark:text-gray-300 mb-4">
+                    {exp.summary}
+                  </p>
+                )}
+                {exp.summary && (
+                  <h4 className="text-sm font-semibold uppercase tracking-wide text-gray-900 dark:text-white mb-2">
+                    What I did
+                  </h4>
+                )}
                 <ul className="space-y-2 mb-4">
                   {exp.description.map((item, i) => (
                     <li
@@ -58,6 +68,26 @@ export default function Timeline({ experiences }: TimelineProps) {
                     </li>
                   ))}
                 </ul>
+                {exp.results && exp.results.length > 0 && (
+                  <>
+                    <h4 className="text-sm font-semibold uppercase tracking-wide text-gray-900 dark:text-white mb-2">
+                      Results
+                    </h4>
+                    <ul className="space-y-2 mb-4">
+                      {exp.results.map((item, i) => (
+                        <li
+                          key={i}
+                          className="text-gray-600 dark:text-gray-400 flex items-start"
+                        >
+                          <span className="text-primary-600 dark:text-primary-400 mr-2">
+                            •
+                          </span>
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                )}
                 {exp.tech && exp.tech.length > 0 && (
                   <div className="flex flex-wrap gap-2">
                     {exp.tech.map((tech, i) => (

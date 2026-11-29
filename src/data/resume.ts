@@ -5,7 +5,7 @@ import { experiences } from './experience'
 export const resume: Resume = {
   personal: siteMeta,
   summary:
-    'Senior Mobile Engineer specializing in Flutter and Dart, with 10 years in software since 2016, building mobile products across fintech, healthcare financing, e-commerce and enterprise. Currently at Talento, owning mobile engineering for Fidat\'s patient-facing app across iOS and Android, with native iOS/Android integrations, payments and mobile security.',
+    "I'm a Senior Mobile Engineer with 10 years in software since 2016, from hybrid apps in Ionic and Angular to Flutter today, including the native iOS and Android side in Swift and Kotlin. I'm at my best taking over a mobile app and owning it: today Fidat, a healthcare financing app where I'm the sole mobile engineer, and before that Maraya, a luxury e-commerce app I took over shortly before launch.",
   experience: experiences,
   education: [
     {
@@ -17,41 +17,24 @@ export const resume: Resume = {
   ],
   skills: [
     {
-      category: 'Mobile Development',
-      items: ['Flutter', 'Dart', 'Native iOS/Android integrations'],
+      category: 'Mobile',
+      items: ['Flutter', 'Dart', 'Native iOS/Android integrations (Swift, Kotlin)', 'Ionic, Angular and Cordova (earlier work)'],
     },
     {
       category: 'Architecture & State Management',
-      items: [
-        'Clean Architecture',
-        'MVVM / MVC',
-        'Modular Monorepos',
-        'Micro-frontend',
-        'Domain-Driven Design (DDD)',
-        'Design Patterns',
-        'BLoC / Cubit',
-        'GetX / Riverpod',
-        'Provider',
-      ],
+      items: ['Feature-based Clean Architecture', 'Modular monorepos (Melos)', 'BLoC / Cubit', 'Provider', 'GetX', 'Stacked'],
     },
     {
-      category: 'Cloud & Integration',
-      items: [
-        'Firebase / Supabase',
-        'REST API / GraphQL',
-        'Payment Integration',
-        'Fastlane',
-        'GitHub Actions',
-        'Bitrise',
-      ],
+      category: 'Integrations',
+      items: ['REST APIs', 'Firebase', 'Payment integrations (card payments, Apple Pay, buy now pay later)', 'Sentry', 'Shorebird', 'Customer.io', 'Adjust'],
     },
     {
-      category: 'Databases & Storage',
-      items: ['Hive / NoSQL', 'Shared Preferences / Secure Storage'],
+      category: 'Testing & Delivery',
+      items: ['Unit and widget testing', 'Fastlane', 'GitHub Actions'],
     },
     {
-      category: 'Testing & CI/CD',
-      items: ['Unit Testing', 'Widget Testing', 'Mockito', 'CI/CD Code Coverage Optimization'],
+      category: 'Web',
+      items: ['React and TypeScript (this site)'],
     },
     {
       category: 'AI Tools',
