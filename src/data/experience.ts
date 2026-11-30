@@ -12,11 +12,11 @@ export const experiences: Experience[] = [
     summary:
       "I took over Fidat's Flutter app in March 2026 and became its sole mobile engineer after the handover. Fidat is a patient-facing healthcare-financing app for the Saudi market: identity verification, financing applications, digital contract signing and payments.",
     description: [
-      'Own the mobile architecture of the existing Flutter app, and extended its feature-based Clean Architecture as I built new steps in the financing journey, starting by reorganizing sign-in and navigation so new journeys were easier to add.',
-      "Own the mobile integration layer across many API integrations, and designed how the app holds each one's states and failure cases.",
+      "Own the mobile architecture and extended the app's feature-based Clean Architecture as I built new financing flows, starting with sign-in and navigation.",
+      'Own the app-side integrations and define how key financing and payment flows handle API responses and failure cases with backend engineers.',
       'Delivered native card payments on iOS and Android and Apple Pay on iOS, and improved the installment and settlement flows.',
       "Added an app lock on top of sign-in, and selected and integrated runtime app protection for the client's security and compliance requirements.",
-      'Work directly with the UI/UX designer on usability decisions, reviewing flows for how they behave on mobile, not just how they look.',
+      'Work with the designer to review mobile flows and refine usability and platform behavior.',
       'Set up automated iOS releases and GitHub Actions release and pull-request checks, and extended the existing Android release workflow.',
       'Helped set up a shared way of handing off work with the backend and full-stack engineers: features in Jira, implementation handoffs in Markdown both ways, and docs in Confluence, documenting the API behavior and failure cases everyone builds from.',
     ],
@@ -96,7 +96,7 @@ export const experiences: Experience[] = [
     ],
     results: [
       'Received a certificate of appreciation in July 2022 for my work on the Erwaa app.',
-      'Erwaa has 100K+ downloads on Google Play and a 4.7★ rating from 63K+ ratings on the App Store.',
+      'Product reach: Erwaa has 100K+ downloads on Google Play.',
     ],
     tech: ['Flutter', 'BLoC / Cubit', 'Stacked', 'Firebase', 'REST APIs'],
   },
@@ -113,9 +113,8 @@ export const experiences: Experience[] = [
       'Worked on online payments, cart rules and delivery address selection in Radwa Express, and prepared builds for TestFlight and Android internal testing.',
       'Integrated QR-code scanning, WordPress APIs and REST APIs for commerce flows.',
     ],
-    results: [
-      'Radwa Express has 50K+ downloads on Google Play and a 4.5★ rating from 5.8K+ ratings on the App Store, and Jawhara has 10K+ downloads on Google Play.',
-    ],
+    resultsHeading: 'Product reach',
+    results: ['Radwa Express has 50K+ downloads on Google Play, and Jawhara has 10K+.'],
     tech: ['Flutter', 'REST APIs', 'WordPress APIs', 'Firebase'],
   },
   {

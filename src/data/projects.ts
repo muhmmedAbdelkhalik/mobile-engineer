@@ -67,7 +67,9 @@ export const projects: Project[] = [
       "A VS Code extension that flags outdated Flutter and Dart packages.\n\nWhat I did\n• Built and published the extension.\n• Showed version differences inline in pubspec.yaml.\n• Added individual and bulk updates.\n\nResult\n1K+ installs on the VS Code Marketplace.",
     tech: ['Dart', 'VS Code', 'pub.dev'],
     image: '/mobile-engineer/projects/flutter-checker-cover.png',
-    links: {},
+    links: {
+      live: 'https://marketplace.visualstudio.com/items?itemName=Abdelkhalik.flutter-checker',
+    },
     featured: false,
   },
   {
@@ -75,7 +77,7 @@ export const projects: Project[] = [
     title: 'Erwaa | إرواء',
     description: "A Flutter charity app in Saudi Arabia for ordering water for mosques and homes.",
     longDescription:
-      "A Flutter charity app in Saudi Arabia for ordering water for mosques and homes, which I joined as a senior mobile engineer during its early MVP stage.\n\nWhat I did\n• Built the mosque ordering flow: choosing a mosque on the map, its products and the order summary.\n• Added scheduled and recurring orders, gift orders, and offers and brands on the products page.\n• Reviewed and merged pull requests across the team, and contributed to the driver app.\n• Later, on a part-time contract, integrated Apple Pay and card checkout, added the wallet, and automated iOS and Android releases with Fastlane and Bitbucket Pipelines (TestFlight, Firebase App Distribution and Google Play).\n• Supported App Store and Google Play releases.\n\nResult\nErwaa has 100K+ downloads on Google Play and a 4.7★ rating from 63K+ ratings on the App Store.",
+      "A Flutter charity app in Saudi Arabia for ordering water for mosques and homes, which I joined as a senior mobile engineer during its early MVP stage.\n\nWhat I did\n• Built the mosque ordering flow: choosing a mosque on the map, its products and the order summary.\n• Added scheduled and recurring orders, gift orders, and offers and brands on the products page.\n• Reviewed and merged pull requests across the team, and contributed to the driver app.\n• Supported App Store and Google Play releases.\n\nLater contribution\nIn a separate part-time engagement after my Squadio contract ended, I integrated Apple Pay and card checkout, added the wallet, and automated mobile builds and distribution with Fastlane and Bitbucket Pipelines.\n\nProduct reach\nErwaa has 100K+ downloads on Google Play.",
     tech: ['Flutter', 'BLoC', 'Firebase', 'REST APIs'],
     image: '/mobile-engineer/projects/erwaa-cover.png',
     links: {
@@ -115,7 +117,7 @@ export const projects: Project[] = [
     title: 'Radwa Express | رضوى إكسبريس',
     description: 'A Saudi grocery app.',
     longDescription:
-      "A Saudi grocery app.\n\nWhat I did\n• Worked on online payments, cart rules and delivery-address selection.\n• Prepared TestFlight and Android internal-testing builds.\n\nResult\nRadwa Express has 50K+ downloads on Google Play and a 4.5★ rating from 5.8K+ ratings on the App Store.",
+      "A Saudi grocery app.\n\nWhat I did\n• Worked on online payments, cart rules and delivery-address selection.\n• Prepared TestFlight and Android internal-testing builds.\n\nProduct reach\nRadwa Express has 50K+ downloads on Google Play.",
     tech: ['Flutter', 'WordPress API', 'Payments'],
     image: '/mobile-engineer/projects/radwa-express-cover.png',
     links: {

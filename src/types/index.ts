@@ -40,6 +40,8 @@ export interface Experience {
   description: string[]
   /** "Results" bullets, only where a source supports them. */
   results?: string[]
+  /** Heading for the results list; defaults to "Results". */
+  resultsHeading?: string
   tech?: string[]
 }
 

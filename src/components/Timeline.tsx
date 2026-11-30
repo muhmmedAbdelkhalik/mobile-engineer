@@ -71,7 +71,7 @@ export default function Timeline({ experiences }: TimelineProps) {
                 {exp.results && exp.results.length > 0 && (
                   <>
                     <h4 className="text-sm font-semibold uppercase tracking-wide text-gray-900 dark:text-white mb-2">
-                      Results
+                      {exp.resultsHeading ?? 'Results'}
                     </h4>
                     <ul className="space-y-2 mb-4">
                       {exp.results.map((item, i) => (

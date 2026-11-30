@@ -5,7 +5,7 @@ import { experiences } from './experience'
 export const resume: Resume = {
   personal: siteMeta,
   summary:
-    "I'm a Senior Mobile Engineer with 10 years in software since 2016, from hybrid apps in Ionic and Angular to Flutter today, including the native iOS and Android side in Swift and Kotlin. I'm at my best taking over a mobile app and owning it: today Fidat, a healthcare financing app where I'm the sole mobile engineer, and before that Maraya, a luxury e-commerce app I took over shortly before launch.",
+    "I'm a Senior Mobile Engineer with 10 years in software since 2016, from hybrid apps in Ionic and Angular to Flutter today, with native iOS and Android integrations in Swift and Kotlin. I'm at my best taking over a mobile app and owning it: today Fidat, a healthcare financing app where I'm the sole mobile engineer, and before that Maraya, a luxury e-commerce app I took over shortly before launch.",
   experience: experiences,
   education: [
     {
