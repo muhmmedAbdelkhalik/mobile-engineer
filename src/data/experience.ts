@@ -96,8 +96,8 @@ export const experiences: Experience[] = [
     ],
     results: [
       'Received a certificate of appreciation in July 2022 for my work on the Erwaa app.',
-      'Product reach: Erwaa has 100K+ downloads on Google Play.',
     ],
+    reach: ['Erwaa has 100K+ downloads on Google Play.'],
     tech: ['Flutter', 'BLoC / Cubit', 'Stacked', 'Firebase', 'REST APIs'],
   },
   {
@@ -113,8 +113,7 @@ export const experiences: Experience[] = [
       'Worked on online payments, cart rules and delivery address selection in Radwa Express, and prepared builds for TestFlight and Android internal testing.',
       'Integrated QR-code scanning, WordPress APIs and REST APIs for commerce flows.',
     ],
-    resultsHeading: 'Product reach',
-    results: ['Radwa Express has 50K+ downloads on Google Play, and Jawhara has 10K+.'],
+    reach: ['Radwa Express has 50K+ downloads on Google Play, and Jawhara has 10K+.'],
     tech: ['Flutter', 'REST APIs', 'WordPress APIs', 'Firebase'],
   },
   {

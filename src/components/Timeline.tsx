@@ -71,10 +71,30 @@ export default function Timeline({ experiences }: TimelineProps) {
                 {exp.results && exp.results.length > 0 && (
                   <>
                     <h4 className="text-sm font-semibold uppercase tracking-wide text-gray-900 dark:text-white mb-2">
-                      {exp.resultsHeading ?? 'Results'}
+                      Results
                     </h4>
                     <ul className="space-y-2 mb-4">
                       {exp.results.map((item, i) => (
+                        <li
+                          key={i}
+                          className="text-gray-600 dark:text-gray-400 flex items-start"
+                        >
+                          <span className="text-primary-600 dark:text-primary-400 mr-2">
+                            •
+                          </span>
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                )}
+                {exp.reach && exp.reach.length > 0 && (
+                  <>
+                    <h4 className="text-sm font-semibold uppercase tracking-wide text-gray-900 dark:text-white mb-2">
+                      Product reach
+                    </h4>
+                    <ul className="space-y-2 mb-4">
+                      {exp.reach.map((item, i) => (
                         <li
                           key={i}
                           className="text-gray-600 dark:text-gray-400 flex items-start"

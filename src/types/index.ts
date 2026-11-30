@@ -40,8 +40,8 @@ export interface Experience {
   description: string[]
   /** "Results" bullets, only where a source supports them. */
   results?: string[]
-  /** Heading for the results list; defaults to "Results". */
-  resultsHeading?: string
+  /** "Product reach" bullets (store download bands), shown apart from Results. */
+  reach?: string[]
   tech?: string[]
 }
 

@@ -172,6 +172,9 @@ export default function CV() {
                     {exp.results?.map((item, index) => (
                       <li key={`r${index}`}>{item}</li>
                     ))}
+                    {exp.reach?.map((item, index) => (
+                      <li key={`p${index}`}>Product reach: {item}</li>
+                    ))}
                   </ul>
                 </div>
               ))}
