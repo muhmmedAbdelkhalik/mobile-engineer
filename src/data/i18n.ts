@@ -73,7 +73,7 @@ export const translations: Record<'en' | 'ar', Translations> = {
     },
     cv: {
       title: 'Curriculum Vitae',
-      download: 'Download PDF',
+      download: 'Download CV (PDF)',
       summary: 'Summary',
       experience: 'Experience',
       education: 'Education',

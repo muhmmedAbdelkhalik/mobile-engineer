@@ -1,16 +1,7 @@
-import { useRef } from 'react'
-import { useReactToPrint } from 'react-to-print'
 import { motion } from 'framer-motion'
 import { resume } from '../data/resume'
 
 export default function CV() {
-  const componentRef = useRef<HTMLDivElement>(null)
-
-  const handlePrint = useReactToPrint({
-    content: () => componentRef.current,
-    documentTitle: `${resume.personal.name}_CV`,
-  })
-
   return (
     <div className="section-padding">
       <div className="container-custom">
@@ -21,7 +12,13 @@ export default function CV() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
         >
-          <button onClick={handlePrint} className="btn-primary inline-flex items-center">
+          <a
+            href="/mobile-engineer/files/Mohammed-Elabd-CV.pdf"
+            download="Mohammed-Elabd-CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary inline-flex items-center"
+          >
             <svg
               className="w-5 h-5 mr-2"
               fill="none"
@@ -35,13 +32,12 @@ export default function CV() {
                 d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
               />
             </svg>
-            Download PDF
-          </button>
+            Download CV (PDF)
+          </a>
         </motion.div>
 
         {/* CV Content */}
         <motion.div
-          ref={componentRef}
           className="max-w-4xl mx-auto bg-white dark:bg-gray-800 shadow-lg rounded-lg p-8 md:p-12 print:shadow-none print:rounded-none print:p-0 print:dark:bg-white print:dark:text-black"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
